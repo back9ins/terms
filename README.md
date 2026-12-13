@@ -240,3 +240,13 @@ Nothing in this Statement shall prevent us from complying with the law.
 This Statement does not confer any third party beneficiary rights.
 We reserve all rights not expressly granted to you.
 You will comply with all applicable laws when using or accessing BackNine.
+
+## Consumer use of BackNine Quote & Apply in ChatGPT
+
+BackNine Quote & Apply in ChatGPT is provided by BackNine Insurance and Financial Services, Inc., a California Department of Insurance licensed agency (license 0I96532). It serves the United States, subject to state, insurer, and product availability.
+
+Illustrative estimates use a fixed example profile and cover participating insurers. They are not personalized prices, guarantees, offers of coverage, or a determination of eligibility. A participating insurer determines underwriting, final pricing, and whether to issue a policy.
+
+If you expressly confirm that you want to start an application from a selected estimate, BackNine creates an application record and provides a private Quote & Apply link. Supported changes require your confirmation. Keep the link private. Review your actual information, any personalized prices, and the carrier’s disclosures before completing and signing an application on Quote & Apply. Using the ChatGPT plugin does not submit an application to an insurer, bind coverage, sign an application, or take payment.
+
+BackNine’s privacy notice describes how the plugin handles your information. The terms and disclosures applicable to your selected insurance product are provided through the application and insurer process. [BackNine privacy notice](https://github.com/back9ins/privacy-policy)
